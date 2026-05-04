@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>9주차 과제</title>
+        <script>
+            //16번문제
+            let cm = Number(prompt("센티미터(cm)을 입력하세요: "));
+
+            if (cm > 0 && !isNaN(cm)) {
+                let inches = cm / 2.54;
+                let feet = cm / 30.48; // 소수 포함 피트
+
+                alert(feet.toFixed(4) + " ft (" + inches.toFixed(2) + " in)");
+            } else {
+                alert("올바른 값을 입력하세요.");
+            }
+
+            //17번문제
+            let r = Number(prompt("반지름을 입력하세요: "));
+            let h = Number(prompt("높이를 입력하세요: "));
+
+            if (r > 0 && h > 0 && !isNaN(r) && !isNaN(h)) {
+                let volume = Math.PI * r * r * h;
+                alert("원기둥의 부피는 " + volume.toFixed(2));
+            } else {
+                alert("올바른 값을 입력하세요.");
+            }
+
+            //18번문제
+            let input = prompt("입력해주세요", "입력");
+            let num = parseInt(input);
+
+            if (num >= 1000 && num <= 9999) {
+                let thousand = parseInt(num / 1000);
+                let hundred = parseInt((num % 1000) / 100);
+                let ten = parseInt((num % 100) / 10);
+                let one = num % 10;
+
+                alert("천의 자리: " + thousand + "\n" + "백의 자리: " + hundred + "\n" + "십의 자리: " + ten + "\n" + "일의 자리: " + one);
+            } else {
+                alert("4자리 정수를 입력하세요.");
+            }
+        </script>
+    </head>
+    <body>
+    </body>
+</html>
